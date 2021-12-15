@@ -86,6 +86,7 @@ See also the list of forks at the end of this page.
 * [tweeeeeeeeeet](https://github.com/lucaminudel/tweeeeeeeeeet) — tweet shortener
 * [URI Template](https://github.com/grncdr/uri-template) — node.js implementation of the URI template draft standard ([RFC 6570](http://tools.ietf.org/html/rfc6570))
 * [uson](https://github.com/burningtree/uson) (μson) — a shorthand for JSON
+* [vismm](https://github.com/obermann/vismm) concept mapping tool (graph editor) using GraphViz DOT file format and parsing it with PEG.js [PEG4DOT](https://github.com/obermann/PEG4DOT).
 * [Walnut](https://thewalnut.io/) — a place for creating virtual environments and programs to visually experiment with your algorithms
 * [WeberLogicJS](https://github.com/cameronbwhite/WeberLogicJS) — JavaScript formal logic parser
 * [XJade](https://github.com/dorny/xjade) — HTML DOM templating engine
